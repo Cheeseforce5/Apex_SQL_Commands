@@ -19,7 +19,7 @@ Each file starts by saying whether it is **read only** or **changes data**.
 
 | File | What it does | |
 |---|---|---|
-| [storage/quota.sql](storage/quota.sql) | How much of the storage allowance is used | read only |
+| [storage/quota.sql](storage/quota.sql) | How much of the storage allowance is used (shows unlimited when there is no limit) | read only |
 | [storage/space_by_table.sql](storage/space_by_table.sql) | Space used per table, biggest first | read only |
 | [storage/recycle_bin.sql](storage/recycle_bin.sql) | Space held by dropped tables | read only |
 | [storage/purge_recycle_bin.sql](storage/purge_recycle_bin.sql) | Empties the recycle bin | **changes data** |
